@@ -47,8 +47,8 @@
     a:focus-visible { outline: 3px solid #ffb364; outline-offset: 4px; }
     footer { background: #fff; color: #202b42; padding-block: 2rem; font-size: .9rem; }
     .footer-logos { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-block-end: 1rem; }
-    .footer-logos img { display: block; width: auto; height: 2.5rem; max-width: 100%; object-fit: contain; }
-    .footer-logos img[src="foerderlogo-bmbfsfj.png"] {height: 5rem;}
+    .footer-logos img { display: block; width: auto; height: 4rem; max-width: 100%; object-fit: contain; }
+    .footer-logos img.funding-logo {width: min(100%, 14rem); height: auto;}
     @media (max-width: 43rem) {
       .hero, .contacts { grid-template-columns: 1fr; }
       .art { width: min(100%, 27rem); margin-inline: auto; }
@@ -130,11 +130,13 @@
   <footer>
     <div class="wrap">
       <div class="footer-logos">
-        <img src="img/foerderlogo-bmbfsfj.png" width="92" height="48" alt="Gefördert vom Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend">
         <img src="img/logo-isy.png" width="22" height="29" alt="Technische Hochschule Lübeck – Institut für Interaktive Systeme (ISy)">
         <img src="img/logo-offener-kanal-sh.png" width="50" height="20" alt="Offener Kanal Schleswig-Holstein">
         <img src="img/logo-luebecker-jugendring.png" width="55" height="17" alt="Lübecker Jugendring">
         <img src="img/logo-lambda-nord.png" width="93" height="18" alt="lambda::nord">
+      </div>
+      <div class="footer-logos">
+        <img src="img/foerderlogo-bmbfsfj.png" width="92" height="48" alt="Gefördert vom Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend">
       </div>
       <p>Stadtrauschen ist der öffentliche Name des Projekts JUPO-RAUM – JugendPolitik Offen: Kommunale Lernräume mit OER gestalten.</p>
     </div>
