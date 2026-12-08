@@ -48,7 +48,12 @@
     footer { background: #fff; color: #202b42; padding-block: 2rem; font-size: .9rem; }
     .footer-logos { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-block-end: 1rem; }
     .footer-logos img { display: block; width: auto; height: 4rem; max-width: 100%; object-fit: contain; }
-    .footer-logos img.funding-logo {width: min(100%, 14rem); height: auto;}
+    .footer-partners > p, .footer-funding > h2 { margin-block-end: .75rem; }
+    .footer-funding { margin-block: 1.5rem 1rem; }
+    .footer-funding > h2 { font-size: 1rem; letter-spacing: normal; }
+    .footer-logos a, .footer-funding a { display: block; max-width: 100%; }
+    .footer-funding a { width: fit-content; }
+    .footer-funding img { display: block; width: 14rem; max-width: 100%; height: auto; }
     @media (max-width: 43rem) {
       .hero, .contacts { grid-template-columns: 1fr; }
       .art { width: min(100%, 27rem); margin-inline: auto; }
@@ -129,15 +134,29 @@
   </div>
   <footer>
     <div class="wrap">
-      <div class="footer-logos">
-        <img src="img/logo-isy.png" width="22" height="29" alt="Technische Hochschule Lübeck – Institut für Interaktive Systeme (ISy)">
-        <img src="img/logo-offener-kanal-sh.png" width="50" height="20" alt="Offener Kanal Schleswig-Holstein">
-        <img src="img/logo-luebecker-jugendring.png" width="55" height="17" alt="Lübecker Jugendring">
-        <img src="img/logo-lambda-nord.png" width="93" height="18" alt="lambda::nord">
+      <div class="footer-partners">
+        <p>Stadtrauschen ist ein Gemeinschaftsprojekt von</p>
+        <div class="footer-logos">
+          <a href="https://www.th-luebeck.de/isy/" target="_blank">
+            <img src="img/logo-isy.png" width="22" height="29" alt="Technische Hochschule Lübeck – Institut für Interaktive Systeme (ISy)">
+          </a>
+          <a href="https://www.oksh.de/" target="_blank">
+            <img src="img/logo-offener-kanal-sh.png" width="50" height="20" alt="Offener Kanal Schleswig-Holstein">
+          </a>
+          <a href="https://www.luebeckerjugendring.de/" target="_blank">
+            <img src="img/logo-luebecker-jugendring.png" width="55" height="17" alt="Lübecker Jugendring">
+          </a>
+          <a href="https://www.lambda-nord.de/" target="_blank">
+            <img src="img/logo-lambda-nord.png" width="93" height="18" alt="lambda::nord">
+          </a>
+        </div>
       </div>
-      <div class="footer-logos">
-        <img src="img/foerderlogo-bmbfsfj.png" width="92" height="48" alt="Gefördert vom Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend">
-      </div>
+      <section class="footer-funding" aria-labelledby="foerderung">
+        <h2 id="foerderung">Förderung</h2>
+        <a href="https://www.bmbfsfj.bund.de/" target="_blank">
+          <img src="img/foerderlogo-bmbfsfj.png" width="92" height="48" alt="Gefördert vom Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend">
+        </a>
+      </section>
       <p>Stadtrauschen ist der öffentliche Name des Projekts JUPO-RAUM – JugendPolitik Offen: Kommunale Lernräume mit OER gestalten.</p>
     </div>
   </footer>
