@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Stadtrauschen ist ein Projekt für Jugendliche in Lübeck. Finde raus, wer in deiner Stadt entscheidet, und misch dich ein.">
+  <title>Stadtrauschen – Wer entscheidet das eigentlich?</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 1.125rem/1.6 system-ui, sans-serif; color: white; background: #293d68; }
+    .surface { background: url("data:image/png;base64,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"), radial-gradient(ellipse at 82% 36%, #176775 0%, transparent 44%), linear-gradient(172deg, #293d68 24%, #31566d 55%, #453557 76%, #273960 100%); }
+    .wrap { max-width: 72rem; margin-inline: auto; padding-inline: clamp(1.25rem, 5vw, 4rem); }
+    header { padding-block-start: 1.8rem; }
+    .brand { display: block; width: 250px; height: auto; }
+    .hero { display: grid; grid-template-columns: 1.05fr 1fr; align-items: center; gap: 1rem; padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font-size: clamp(2.65rem, 6vw, 5.25rem); line-height: 1; letter-spacing: -.055em; }
+    .accent { color: #ffb364; }
+    .hero p { max-width: 39ch; margin-top: 1.35rem; }
+    .art { display: block; width: 100%; height: auto; border-radius: 1rem; }
+    .participate { border-top: 1px solid #ffffff50; padding-block: 2rem 3rem; }
+    h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.1; letter-spacing: -.035em; }
+    .participate > p { margin-top: .6rem; }
+    .contacts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.15rem; }
+    .contact { background: #202f50; border: 1px solid #ffffff40; border-radius: .65rem; padding: 1rem 1.2rem; overflow-wrap: anywhere; }
+    .contact { display: flex; align-items: center; gap: clamp(.65rem, 3vw, 1rem); }
+    .portrait {
+      display: block;
+      flex: 0 0 auto;
+      width: clamp(3.75rem, 10vw, 5rem);
+      height: auto;
+      aspect-ratio: 1;
+      object-fit: cover;
+      border-radius: .55rem;
+    }
+    .faq { border-top: 1px solid #ffffff50; padding-block: 2rem 3rem; }
+    .faq h2 { margin-bottom: 1rem; }
+    .faq details { border-bottom: 1px solid #ffffff50; }
+    .faq details:first-of-type { border-top: 1px solid #ffffff50; }
+    .faq summary { cursor: pointer; padding: .8rem .35rem; font-weight: 650; }
+    .faq summary::marker { color: #ffb364; }
+    .faq summary:focus-visible { outline: 3px solid #ffb364; outline-offset: 3px; }
+    .faq details p { padding: 0 .35rem 1rem; max-width: 65ch; }
+    .contact h3 { font-size: 1.125rem; }
+    .contact p { color: #e0e8f4; font-size: 1rem; }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid #ffb364; outline-offset: 4px; }
+    footer { background: #fff; color: #202b42; padding-block: 2rem; font-size: .9rem; }
+    .footer-logos { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-block-end: 1rem; }
+    .footer-logos img { display: block; width: auto; height: 2.5rem; max-width: 100%; object-fit: contain; }
+    .footer-logos img[src="foerderlogo-bmbfsfj.png"] {height: 5rem;}
+    @media (max-width: 43rem) {
+      .hero, .contacts { grid-template-columns: 1fr; }
+      .art { width: min(100%, 27rem); margin-inline: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="surface">
+    <header class="wrap">
+      <img class="brand" src="img/stadtrauschen-logo.svg" width="139" height="39" alt="Stadtrauschen – Finde raus, wie deine Stadt funktioniert.">
+    </header>
+    <main class="wrap">
+      <section class="hero" aria-labelledby="frage">
+        <div>
+          <h1 id="frage">Wer entscheidet das <span class="accent">eigentlich?</span></h1>
+          <p>Wer entscheidet, wo du in Lübeck skaten kannst oder wann der letzte Bus fährt? Bei Stadtrauschen gehen Jugendliche den Fragen nach, die dich in deiner Stadt beschäftigen. Gemeinsam findet ihr raus, wer mitentscheidet, und macht daraus zum Beispiel ein Video oder einen Podcast. So bringst du deine Sicht in die Diskussion ein.</p>
+        </div>
+        <img class="art" src="img/hl-city.svg" width="366" height="280" alt="Lübeck als bunte Pixelstadt mit Holstentor und den Worten Recherchieren, Drehen, Mitreden.">
+      </section>
+      <section class="participate" aria-labelledby="mitmachen">
+        <h2 id="mitmachen">Du möchtest mitmachen?</h2>
+        <p>Melde dich bei uns, wenn du eine Idee hast oder erst mal wissen willst, wie du einsteigen kannst.</p>
+        <div class="contacts">
+          <!-- Vor Veröffentlichung Namen und mailto-Links einsetzen und jeden Foto-Platzhalter
+               durch ein freigegebenes Bild mit class="portrait" und alt="" ersetzen. -->
+          <article class="contact">
+            <img class="portrait" src="img/kontaktfoto-karim.png" width="320" height="320" alt="">
+            <div>
+              <h3>Karim</h3>
+              <p>arbeitet beim Lübecker Jugendring</p>
+              <p>[E-Mail-Adresse]</p>
+            </div>
+          </article>
+          <article class="contact">
+            <img class="portrait" src="img/kontaktfoto-moritz.png" width="320" height="320" alt="">
+            <div>
+              <h3>Moritz</h3>
+              <p>arbeitet bei lambda::nord</p>
+              <p>[E-Mail-Adresse]</p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="faq" aria-labelledby="faq">
+  <h2 id="faq">Mehr Infos</h2>
+
+  <details>
+    <summary>Stadtrauschen ist von Jugendlichen für Jugendliche</summary>
+    <p>Du wohnst in Lübeck oder bist hier oft unterwegs? Bei Stadtrauschen entscheidest du mit, welche Fragen ihr untersucht. Aus dem, was ihr herausfindet, könnt ihr zum Beispiel einen Podcast oder ein Video für andere Jugendliche machen.</p>
+  </details>
+
+  <details>
+    <summary>Was ist das Ziel?</summary>
+    <p>Du sollst leichter herausfinden können, was in deiner Stadt passiert, wer darüber entscheidet und wie du mitreden kannst.</p>
+  </details>
+
+  <details>
+    <summary>Um welche Themen geht es?</summary>
+    <p>Um alles in Lübeck, was euch interessiert. Warum fährt abends kein Bus mehr? Wo könnt ihr skaten? Was soll sich in eurem Viertel ändern? Ihr entscheidet, welcher Frage ihr nachgeht.</p>
+  </details>
+
+  <details>
+    <summary>Wann und wo trefft ihr euch?</summary>
+    <p>Frag beim <a href="#mitmachen">Projektteam</a> nach dem nächsten Termin und Treffpunkt.</p>
+  </details>
+
+  <details>
+    <summary>Wie kann ich mitmachen?</summary>
+    <p>Schreib einfach einer der <a href="#mitmachen">Kontaktpersonen</a>. Ein kurzer Satz reicht, zum Beispiel „Hi, ich möchte bei Stadtrauschen mitmachen. Wie kann ich einsteigen?“</p>
+  </details>
+
+  <details>
+    <summary>Kostet das was?</summary>
+    <p>Mitmachen ist kostenlos. Stadtrauschen wird mit öffentlichen Mitteln gefördert. Dafür wird Steuergeld eingesetzt.</p>
+  </details>
+</section>
+    </main>
+  </div>
+  <footer>
+    <div class="wrap">
+      <div class="footer-logos">
+        <img src="img/foerderlogo-bmbfsfj.png" width="92" height="48" alt="Gefördert vom Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend">
+        <img src="img/logo-isy.png" width="22" height="29" alt="Technische Hochschule Lübeck – Institut für Interaktive Systeme (ISy)">
+        <img src="img/logo-offener-kanal-sh.png" width="50" height="20" alt="Offener Kanal Schleswig-Holstein">
+        <img src="img/logo-luebecker-jugendring.png" width="55" height="17" alt="Lübecker Jugendring">
+        <img src="img/logo-lambda-nord.png" width="93" height="18" alt="lambda::nord">
+      </div>
+      <p>Stadtrauschen ist der öffentliche Name des Projekts JUPO-RAUM – JugendPolitik Offen: Kommunale Lernräume mit OER gestalten.</p>
+    </div>
+  </footer>
+</body>
+</html>
