@@ -137,28 +137,47 @@
       <div class="footer-partners">
         <p>Stadtrauschen ist ein Gemeinschaftsprojekt von</p>
         <div class="footer-logos">
-          <a href="https://www.th-luebeck.de/isy/" target="_blank">
+          <a href="https://www.th-luebeck.de/isy/">
             <img src="img/logo-isy.png" width="22" height="29" alt="Technische Hochschule Lübeck – Institut für Interaktive Systeme (ISy)">
           </a>
-          <a href="https://www.oksh.de/" target="_blank">
+          <a href="https://www.oksh.de/">
             <img src="img/logo-offener-kanal-sh.png" width="50" height="20" alt="Offener Kanal Schleswig-Holstein">
           </a>
-          <a href="https://www.luebeckerjugendring.de/" target="_blank">
+          <a href="https://www.luebeckerjugendring.de/">
             <img src="img/logo-luebecker-jugendring.png" width="55" height="17" alt="Lübecker Jugendring">
           </a>
-          <a href="https://www.lambda-nord.de/" target="_blank">
+          <a href="https://www.lambda-nord.de/">
             <img src="img/logo-lambda-nord.png" width="93" height="18" alt="lambda::nord">
           </a>
         </div>
       </div>
       <section class="footer-funding" aria-labelledby="foerderung">
         <h2 id="foerderung">Förderung</h2>
-        <a href="https://www.bmbfsfj.bund.de/" target="_blank">
+        <a href="https://www.bmbfsfj.bund.de/">
           <img src="img/foerderlogo-bmbfsfj.png" width="92" height="48" alt="Gefördert vom Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend">
         </a>
       </section>
       <p>Stadtrauschen ist der öffentliche Name des Projekts JUPO-RAUM – JugendPolitik Offen: Kommunale Lernräume mit OER gestalten.</p>
+      <p class="footer-imprint"><a href="https://www.th-luebeck.de/isy/impressum/">Impressum</a></p>
     </div>
   </footer>
+  <script>
+    const surface = document.querySelector(".surface");
+
+    function resetPointer() {
+      surface.removeAttribute("data-pointer-active");
+    }
+
+    surface.addEventListener("pointermove", (event) => {
+      if (event.pointerType === "touch") return;
+      const bounds = surface.getBoundingClientRect();
+      surface.style.setProperty("--pointer-x", `${event.clientX - bounds.left}px`);
+      surface.style.setProperty("--pointer-y", `${event.clientY - bounds.top}px`);
+      surface.setAttribute("data-pointer-active", "");
+    }, { passive: true });
+
+    surface.addEventListener("pointerleave", resetPointer);
+    surface.addEventListener("pointercancel", resetPointer);
+  </script>
 </body>
 </html>
